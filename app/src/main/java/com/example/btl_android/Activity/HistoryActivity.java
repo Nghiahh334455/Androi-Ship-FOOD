@@ -33,7 +33,7 @@ public class HistoryActivity extends AppCompatActivity {
             historyList = new ArrayList<>();
         }
         // Đảo ngược danh sách để đơn hàng mới nhất lên đầu
-        Collections.reverse(historyList);
+      //  Collections.reverse(historyList);
 
         adapter = new OrderAdapter(historyList, this);
         binding.recyclerHistory.setLayoutManager(new LinearLayoutManager(this));

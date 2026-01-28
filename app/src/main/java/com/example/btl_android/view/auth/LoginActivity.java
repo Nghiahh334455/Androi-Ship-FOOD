@@ -112,9 +112,7 @@ public class LoginActivity extends AppCompatActivity {
 
 
 
-//        tvQuenMK.setOnClickListener(view -> {
-//            startActivity(new Intent(LoginActivity.this, ForgotPasswordActivity.class));
-//        });
+
 
         // Tạo chữ "Đăng ký" màu xanh và có thể click
         String fullText = "Bạn chưa có tài khoản YummiGO? Đăng ký";
